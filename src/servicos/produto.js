@@ -8,6 +8,7 @@ async function getProdutos(){
     return response.data
 }
 
+
 export{
     getProdutos
 }

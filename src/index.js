@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Header from './componentes/Header';
 import Produto from './rotas/Produto';
 import Cadastro from './rotas/Cadastro';
+import CadastroProduto from './rotas/CadastroProduto';
 
 
 const GlobalStyle = createGlobalStyle`
@@ -39,6 +40,7 @@ root.render(
       <Route path= "/produto" element = {<Produto/>}/>
       <Route path= "/" element = {<Home />}/>
       <Route path='/cadastro' element = {<Cadastro/>}/>
+      <Route path='/cadastroproduto' element = {<CadastroProduto/>}/>
     </Routes>
     </BrowserRouter>
   </React.StrictMode>

@@ -1,6 +1,6 @@
 import styled from 'styled-components'
 import { Link } from 'react-router-dom'
-const textoOpcao = ['Cadastro','Cobrança','Produto','Vendas']
+const textoOpcao = ['Cadastro','CadastroProduto','Cobrança','Produto','Vendas']
 
 
 const Opcoes = styled.ul`

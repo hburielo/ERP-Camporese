@@ -90,28 +90,7 @@ const Button = styled.button`
   }
 `;
 
-const Divider = styled.div`
-  text-align: center;
-  margin: 25px 0;
-  position: relative;
-  color: #999;
 
-  &::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: #e1e5e9;
-  }
-
-  span {
-    background: white;
-    padding: 0 15px;
-    position: relative;
-  }
-`;
 
 const RegisterSection = styled.div`
   text-align: center;
